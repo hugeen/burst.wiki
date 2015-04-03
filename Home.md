@@ -1,14 +1,5 @@
-# Burst libraries
-
-## Core
-
-### Assert
-
-### Event
-
-## Time
-
-### Animation Loop
-
-## DOM
-
+* Getting started
+* Documentation
+* How to contribute
+* Write specs
+* Guidelines
