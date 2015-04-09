@@ -8,7 +8,9 @@ A publish/subscribe library that works without polluting your objects with metho
 on(object, 'event name', listener);
 emit(object, 'event name');
 ````
-<https://github.com/hugeen/Burst/blob/master/lib/core/event.js>
+
+* [Source](https://github.com/hugeen/Burst/blob/master/lib/core/event.js)
+* [Specs](https://github.com/hugeen/Burst/blob/master/specs/core/event_spec.js)
 
 ### Assert
 
