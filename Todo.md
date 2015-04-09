@@ -15,6 +15,7 @@
 
 ## Time
 
+* Refactor Animation Loop
 * Delay
 * Defer
 * Throttle
@@ -34,8 +35,9 @@
 
 ## Specs
 
-* Async support on specs
-* PhantomJS Runner
+* PhantomJS script for specs runner
+* DRY specs with helpers
+* Better specs runner using events and queues
 
 
 ## Build and Debug
