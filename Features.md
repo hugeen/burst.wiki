@@ -146,6 +146,18 @@ getPositionFromViewport(element);
 
 ### Animation Loop
 
+Request animation frame wrapper
+
+* [Source](https://github.com/hugeen/Burst/blob/master/lib/time/animation_loop.js)
+* [Specs](https://github.com/hugeen/Burst/blob/master/specs/time/animation_loop_spec.js)
+
+````
+animationLoop(function (handler) {
+    handler.deltaTime;
+    handler.stop();
+});
+````
+
 ***
 
 ## Transports
