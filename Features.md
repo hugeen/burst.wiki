@@ -30,9 +30,9 @@ assert(true, 'should pass');
 
 ## DOM
 
-### Traversing
+Collection of libraries to handle DOM elements.
 
-Get elements
+### Traversing
 
 * [Source](https://github.com/hugeen/Burst/blob/master/lib/dom/traversing.js)
 * [Specs](https://github.com/hugeen/Burst/blob/master/specs/dom/traversing_spec.js)
@@ -42,8 +42,6 @@ getElements('div');
 ````
 
 ### Manipulation
-
-Manipulate elements
 
 * [Source](https://github.com/hugeen/Burst/blob/master/lib/dom/manipulation.js)
 * [Specs](https://github.com/hugeen/Burst/blob/master/specs/dom/manipulation_spec.js)
@@ -84,6 +82,19 @@ domReady(initFunction);
 ````
 
 ### Utils
+
+* [Source](https://github.com/hugeen/Burst/blob/master/lib/dom/events.js)
+* [Specs](https://github.com/hugeen/Burst/blob/master/specs/dom/events_spec.js)
+
+````
+eachElement(elements, iterator);
+
+is(element, 'div');
+
+isElement(element);
+
+isWindow(window);
+````
 
 ### Accessors
 
