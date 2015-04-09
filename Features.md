@@ -28,7 +28,7 @@ assert(true, 'should pass');
 
 ***
 
-## Dom
+## DOM
 
 ### Traversing
 
@@ -42,6 +42,31 @@ getElements('div');
 ````
 
 ### Manipulation
+
+Manipulate elements
+
+* [Source](https://github.com/hugeen/Burst/blob/master/lib/dom/manipulation.js)
+* [Specs](https://github.com/hugeen/Burst/blob/master/specs/dom/manipulation_spec.js)
+
+````javascript
+show(element);
+
+hide(element);
+
+addClass(element, 'article');
+
+removeClass(element, 'article');
+
+hasClass(element, 'article')
+
+append(container, element);
+
+prepend(container, element);
+
+remove(element);
+
+empty(element);
+````
 
 ### Events
 
