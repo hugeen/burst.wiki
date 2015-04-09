@@ -14,6 +14,14 @@ emit(object, 'event name');
 
 ### Assert
 
+A minimalist assertion library
+
+````javascript
+assert(true, 'should pass');
+````
+* [Source](https://github.com/hugeen/Burst/blob/master/lib/core/assert.js)
+* [Specs](https://github.com/hugeen/Burst/blob/master/specs/core/assert_spec.js)
+
 ***
 
 ## Dom
