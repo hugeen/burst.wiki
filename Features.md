@@ -7,7 +7,7 @@ A publish/subscribe library that works without polluting your objects with metho
 * [Source](https://github.com/hugeen/Burst/blob/master/lib/core/event.js)
 * [Specs](https://github.com/hugeen/Burst/blob/master/specs/core/event_spec.js)
 
-````javascript
+````
 on(object, 'event name', listener);
 
 emit(object, 'event name');
@@ -22,7 +22,7 @@ A minimalist assertion library
 * [Source](https://github.com/hugeen/Burst/blob/master/lib/core/assert.js)
 * [Specs](https://github.com/hugeen/Burst/blob/master/specs/core/assert_spec.js)
 
-````javascript
+````
 assert(true, 'should pass');
 ````
 
@@ -37,7 +37,7 @@ Get elements
 * [Source](https://github.com/hugeen/Burst/blob/master/lib/dom/traversing.js)
 * [Specs](https://github.com/hugeen/Burst/blob/master/specs/dom/traversing_spec.js)
 
-````javascript
+````
 getElements('div');
 ````
 
@@ -48,7 +48,7 @@ Manipulate elements
 * [Source](https://github.com/hugeen/Burst/blob/master/lib/dom/manipulation.js)
 * [Specs](https://github.com/hugeen/Burst/blob/master/specs/dom/manipulation_spec.js)
 
-````javascript
+````
 show(element);
 
 hide(element);
@@ -57,7 +57,7 @@ addClass(element, 'article');
 
 removeClass(element, 'article');
 
-hasClass(element, 'article')
+hasClass(element, 'article');
 
 append(container, element);
 
@@ -79,7 +79,7 @@ Getters / setters for element styles and attributes
 * [Source](https://github.com/hugeen/Burst/blob/master/lib/dom/accessors.js)
 * [Specs](https://github.com/hugeen/Burst/blob/master/specs/dom/accessors_spec.js)
 
-````javascript
+````
 getStyle(element, 'font-size');
 
 getStyles(element);
@@ -102,7 +102,7 @@ Element size and position
 * [Source](https://github.com/hugeen/Burst/blob/master/lib/dom/dimensions.js)
 * [Specs](https://github.com/hugeen/Burst/blob/master/specs/dom/dimensions_spec.js)
 
-````javascript
+````
 getHeight(element);
 
 getWidth(element);
