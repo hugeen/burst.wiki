@@ -30,9 +30,17 @@ assert(true, 'should pass');
 
 ## Dom
 
+### Traversing
+
+### Manipulation
+
+### Events
+
+### Utils
+
 ### Accessors
 
-Getters / Setters for element styles and attributes
+Getters / setters for element styles and attributes
 
 ````javascript
 getStyle(element, 'font-size');
@@ -55,13 +63,24 @@ setAttributes(element, {title: 'Hello World', alt: 'Hello World'});
 
 ### Dimensions
 
-### Manipulation
+Element size and position
 
-### Events
+````javascript
+getHeight(element);
 
-### Traversing
+getWidth(element);
 
-### Utils
+getSize(element);
+
+getPosition(element);
+
+getOffset(element);
+
+getPositionFromViewport(element);
+````
+
+* [Source](https://github.com/hugeen/Burst/blob/master/lib/dom/dimensions.js)
+* [Specs](https://github.com/hugeen/Burst/blob/master/specs/dom/dimensions_spec.js)
 
 ***
 
