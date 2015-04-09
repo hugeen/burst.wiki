@@ -74,9 +74,9 @@ Handle dom events
 * [Specs](https://github.com/hugeen/Burst/blob/master/specs/dom/events_spec.js)
 
 ````
-addListener(document, 'click', clickHandler);
+addListener(element, 'click', clickHandler);
 
-removeListener(document, 'click', clickHandler);
+removeListener(element, 'click', clickHandler);
 
 domReady(initFunction);
 ````
