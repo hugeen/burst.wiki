@@ -23,8 +23,8 @@ A minimalist assertion library
 assert(true, 'should pass');
 ````
 
-* [Source](https://github.com/hugeen/Burst/blob/master/lib/core/assert.js)
-* [Specs](https://github.com/hugeen/Burst/blob/master/specs/core/assert_spec.js)
+[Source](https://github.com/hugeen/Burst/blob/master/lib/core/assert.js)
+[Specs](https://github.com/hugeen/Burst/blob/master/specs/core/assert_spec.js)
 
 ***
 
