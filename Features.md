@@ -1,6 +1,11 @@
-## Core
+### Core
 
-### Events
+### Event
+
+A publish/subscribe library that works without polluting your objects with methods or properties.
+
+    on(object, 'event name', listener);
+    emit(object, 'event name');
 
 ### Assert
 
