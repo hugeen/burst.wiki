@@ -4,6 +4,9 @@
 
 A publish/subscribe library that works without polluting your objects with methods or properties.
 
+* [Source](https://github.com/hugeen/Burst/blob/master/lib/core/event.js)
+* [Specs](https://github.com/hugeen/Burst/blob/master/specs/core/event_spec.js)
+
 ````javascript
 on(object, 'event name', listener);
 
@@ -12,19 +15,16 @@ emit(object, 'event name');
 removeListener(object, 'event name', listener);
 ````
 
-* [Source](https://github.com/hugeen/Burst/blob/master/lib/core/event.js)
-* [Specs](https://github.com/hugeen/Burst/blob/master/specs/core/event_spec.js)
-
 ### Assert
 
 A minimalist assertion library
 
+* [Source](https://github.com/hugeen/Burst/blob/master/lib/core/assert.js)
+* [Specs](https://github.com/hugeen/Burst/blob/master/specs/core/assert_spec.js)
+
 ````javascript
 assert(true, 'should pass');
 ````
-
-[Source](https://github.com/hugeen/Burst/blob/master/lib/core/assert.js)
-[Specs](https://github.com/hugeen/Burst/blob/master/specs/core/assert_spec.js)
 
 ***
 
@@ -34,12 +34,12 @@ assert(true, 'should pass');
 
 Get elements
 
+* [Source](https://github.com/hugeen/Burst/blob/master/lib/dom/traversing.js)
+* [Specs](https://github.com/hugeen/Burst/blob/master/specs/dom/traversing_spec.js)
+
 ````javascript
 getElements('div');
 ````
-
-* [Source](https://github.com/hugeen/Burst/blob/master/lib/dom/traversing.js)
-* [Specs](https://github.com/hugeen/Burst/blob/master/specs/dom/traversing_spec.js)
 
 ### Manipulation
 
@@ -50,6 +50,9 @@ getElements('div');
 ### Accessors
 
 Getters / setters for element styles and attributes
+
+* [Source](https://github.com/hugeen/Burst/blob/master/lib/dom/accessors.js)
+* [Specs](https://github.com/hugeen/Burst/blob/master/specs/dom/accessors_spec.js)
 
 ````javascript
 getStyle(element, 'font-size');
@@ -67,12 +70,12 @@ setAttribute(element, 'title', 'Hello World');
 setAttributes(element, {title: 'Hello World', alt: 'Hello World'});
 ````
 
-* [Source](https://github.com/hugeen/Burst/blob/master/lib/dom/accessors.js)
-* [Specs](https://github.com/hugeen/Burst/blob/master/specs/dom/accessors_spec.js)
-
 ### Dimensions
 
 Element size and position
+
+* [Source](https://github.com/hugeen/Burst/blob/master/lib/dom/dimensions.js)
+* [Specs](https://github.com/hugeen/Burst/blob/master/specs/dom/dimensions_spec.js)
 
 ````javascript
 getHeight(element);
@@ -87,9 +90,6 @@ getOffset(element);
 
 getPositionFromViewport(element);
 ````
-
-* [Source](https://github.com/hugeen/Burst/blob/master/lib/dom/dimensions.js)
-* [Specs](https://github.com/hugeen/Burst/blob/master/specs/dom/dimensions_spec.js)
 
 ***
 
