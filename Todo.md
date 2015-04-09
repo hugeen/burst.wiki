@@ -27,7 +27,7 @@
 * Assets Loader
 
 
-# XHR
+## XHR
 
 * Rewrite get & post functions
 
