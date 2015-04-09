@@ -32,6 +32,15 @@ assert(true, 'should pass');
 
 ### Traversing
 
+Get elements
+
+````javascript
+getElements('div');
+````
+
+* [Source](https://github.com/hugeen/Burst/blob/master/lib/dom/traversing.js)
+* [Specs](https://github.com/hugeen/Burst/blob/master/specs/dom/traversing_spec.js)
+
 ### Manipulation
 
 ### Events
