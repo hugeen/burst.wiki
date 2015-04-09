@@ -159,7 +159,3 @@ animationLoop(function (handler) {
 ````
 
 ***
-
-## Transports
-
-### XHR
