@@ -70,6 +70,19 @@ empty(element);
 
 ### Events
 
+Handle dom events
+
+* [Source](https://github.com/hugeen/Burst/blob/master/lib/dom/events.js)
+* [Specs](https://github.com/hugeen/Burst/blob/master/specs/dom/events_spec.js)
+
+````
+addListener(document, 'click', clickHandler);
+
+removeListener(document, 'click', clickHandler);
+
+domReady(initFunction);
+````
+
 ### Utils
 
 ### Accessors
