@@ -1,4 +1,4 @@
-* [Readme](https://github.com/hugeen/Burst/blob/master/Readme.md)
+# [Readme](https://github.com/hugeen/Burst/blob/master/Readme.md)
 * [Features](https://github.com/hugeen/Burst/wiki/Features)
     * [Core](https://github.com/hugeen/Burst/wiki/Features#core)
         * [Event](https://github.com/hugeen/Burst/wiki/Features#event)
