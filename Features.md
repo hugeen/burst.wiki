@@ -6,7 +6,9 @@ A publish/subscribe library that works without polluting your objects with metho
 
 ````javascript
 on(object, 'event name', listener);
+
 emit(object, 'event name');
+
 removeListener(object, 'event name', listener);
 ````
 
@@ -34,12 +36,17 @@ Getters / Setters for element styles and attributes
 
 ````javascript
 getStyle(element, 'font-size');
+
 getStyles(element);
+
 setStyle(element, 'font-size', '16px');
+
 setStyles(element, {top: '10px', left: '10px'});
 
 getAttribute(element, 'title');
+
 setAttribute(element, 'title', 'Hello World');
+
 setAttributes(element, {title: 'Hello World', alt: 'Hello World'});
 ````
 
