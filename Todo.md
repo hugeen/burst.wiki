@@ -15,7 +15,7 @@
 
 ## Time
 
-* Refactor Animation Loop
+* Rewrite animation loop
 * Delay
 * Defer
 * Throttle
