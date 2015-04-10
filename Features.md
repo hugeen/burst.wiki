@@ -106,8 +106,6 @@ Getters / setters for element styles and attributes
 ````
 getStyle(element, 'font-size');
 
-getStyles(element);
-
 setStyle(element, 'font-size', '16px');
 
 setStyles(element, {top: '10px', left: '10px'});
