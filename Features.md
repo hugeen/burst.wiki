@@ -156,7 +156,7 @@ startAnimationLoop(object);
 
 on(object, 'enter frame', listener);
 
-startAnimationLoop(object);
+stopAnimationLoop(object);
 ````
 
 ***
