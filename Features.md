@@ -152,10 +152,11 @@ Request animation frame wrapper
 * [Specs](https://github.com/hugeen/Burst/blob/master/specs/time/animation_loop_spec.js)
 
 ````
-animationLoop(function (handler) {
-    handler.deltaTime;
-    handler.stop();
-});
+startAnimationLoop(object);
+
+on(object, 'enter frame', listener);
+
+startAnimationLoop(object);
 ````
 
 ***
