@@ -1,8 +1,3 @@
-## All
-
-* Better function names
-
-
 ## DOM
 
 * Event delegation
