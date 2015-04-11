@@ -13,7 +13,7 @@
 
 ## Transport
 
-* Assets Loader
+* Assets Loader using queues
 
 
 ## Specs
