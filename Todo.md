@@ -13,13 +13,7 @@
 
 ## Transport
 
-* DOM Transport (img, video, audio)
 * Assets Loader
-
-
-## XHR
-
-* Rewrite get & post functions
 
 
 ## Specs
