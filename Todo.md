@@ -32,3 +32,9 @@
 * Babel
 * Watch
 * Sourcemaps
+
+
+# Features Documentation
+
+* Add XHR transport
+* Add Media transport
