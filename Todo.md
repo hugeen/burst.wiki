@@ -27,11 +27,13 @@
 * Better specs for all
 
 
-## Build and Debug
+## Build and Debug using Gulp
 
 * Production build
+    * Concat
+    * Minify
 * Development build
-    * Gulp watch
+    * Watch
     * Sourcemaps
 
 
