@@ -37,6 +37,8 @@ A minimalist queue processor
 startQueue(items, 3);
 
 callNextItem(items);
+
+on(items, 'complete', listener);
 ````
 
 ***
