@@ -3,11 +3,6 @@
 * Better function names
 
 
-## Core
-
-* Queue
-
-
 ## DOM
 
 * Event delegation
