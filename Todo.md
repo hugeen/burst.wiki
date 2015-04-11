@@ -1,4 +1,4 @@
-## DOM
+## Dom
 
 * Event delegation
 * Harmonize dom events with core events
@@ -15,6 +15,11 @@
 ## Transport
 
 * Assets Loader using queues
+
+
+## Rendering
+
+* Draft things about DOM / Canvas 2D / WebGL
 
 
 ## Specs
