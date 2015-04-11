@@ -26,6 +26,19 @@ A minimalist assertion library
 assert(true, 'should pass');
 ````
 
+### Queue
+
+A minimalist queue processor
+
+* [Source](https://github.com/hugeen/Burst/blob/master/lib/core/queue.js)
+* [Specs](https://github.com/hugeen/Burst/blob/master/specs/core/queue_spec.js)
+
+````
+startQueue(items, 3);
+
+callNextItem(items);
+````
+
 ***
 
 ## DOM
