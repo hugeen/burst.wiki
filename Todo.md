@@ -29,10 +29,10 @@
 
 ## Build and Debug
 
-* Gulp
-* Babel
-* Watch
-* Sourcemaps
+* Production build
+* Development build
+    * Gulp watch
+    * Sourcemaps
 
 
 ## Documentation
