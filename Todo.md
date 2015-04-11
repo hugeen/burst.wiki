@@ -34,7 +34,8 @@
 * Sourcemaps
 
 
-# Features Documentation
+## Documentation
 
+* Better examples
 * Add XHR transport
 * Add Media transport
