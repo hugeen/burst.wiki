@@ -165,11 +165,11 @@ Request animation frame wrapper
 * [Specs](https://github.com/hugeen/Burst/blob/master/specs/time/animation_loop_spec.js)
 
 ````
-startAnimationLoop(object);
+enableAnimationLoop(object);
 
 on(object, 'enter frame', listener);
 
-stopAnimationLoop(object);
+disableAnimationLoop(object);
 ````
 
 ***
