@@ -6,7 +6,7 @@
     * [Event](https://github.com/hugeen/Burst/wiki/Features#event)
     * [Assert](https://github.com/hugeen/Burst/wiki/Features#assert)
     * [Queue](https://github.com/hugeen/Burst/wiki/Features#queue)
-* [DOM](https://github.com/hugeen/Burst/wiki/Features#dom)
+* [Dom](https://github.com/hugeen/Burst/wiki/Features#dom)
     * [Traversing](https://github.com/hugeen/Burst/wiki/Features#traversing)
     * [Manipulation](https://github.com/hugeen/Burst/wiki/Features#manipulation)
     * [Events](https://github.com/hugeen/Burst/wiki/Features#events)
