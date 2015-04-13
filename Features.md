@@ -43,7 +43,7 @@ on(items, 'complete', listener);
 
 ***
 
-## DOM
+## Dom
 
 Collection of libraries to handle DOM elements.
 
