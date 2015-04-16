@@ -1,7 +1,6 @@
 ## Dom
 
 * Event delegation
-* Harmonize dom events with core events
 
 
 ## Time
