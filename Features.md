@@ -81,7 +81,7 @@ remove(element);
 empty(element);
 ````
 
-### Events
+### Event
 
 Handle dom events
 
@@ -89,7 +89,11 @@ Handle dom events
 * [Specs](https://github.com/hugeen/Burst/blob/master/specs/dom/events_spec.js)
 
 ````
-addListener(element, 'click', clickHandler);
+enableDomEvents();
+
+disableDomEvents();
+
+on(element, 'click', clickHandler);
 
 removeListener(element, 'click', clickHandler);
 
