@@ -1,6 +1,7 @@
 ## Dom
 
 * Event delegation
+* Clean and document events map
 
 
 ## Time
