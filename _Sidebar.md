@@ -16,5 +16,3 @@
 * [Time](https://github.com/hugeen/Burst/wiki/Features#time)
     * [Animation Loop](https://github.com/hugeen/Burst/wiki/Features#animation-loop)
 
-# [Todo](https://github.com/hugeen/Burst/wiki/Todo)
-
